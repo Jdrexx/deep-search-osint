@@ -7,6 +7,7 @@ Passive domain reconnaissance: subdomains, WHOIS, DNS records, metadata, and cle
 ![osint-demo](screenshots/osint-demo.png)
 
 ## Features
+
 - Domain/company passive search
 - WHOIS metadata lookup
 - DNS record inspection
@@ -23,11 +24,13 @@ uv run uvicorn src.main:app --reload --port 8108
 Open: http://localhost:8108
 
 ## API
+
 - `GET /` - browser demo
 - `GET /api/health` - health check
 - `GET /docs` - interactive FastAPI docs
 
 ## Verify
+
 ```bash
 uv run pytest -q
 ```
