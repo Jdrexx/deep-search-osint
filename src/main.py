@@ -105,6 +105,7 @@ def rdap_lookup(domain: str) -> dict:
         )
         # The request target is assembled from a fixed HTTPS origin; the domain
         # was validated by DomainRequest.validate_domain and URL-encoded.
+        # nosemgrep: dynamic-urllib-use-detected - fixed https rdap origin; domain validated and URL-encoded
         with urllib.request.urlopen(request, timeout=10) as response:  # nosec B310
             data = json.loads(response.read().decode())
         return {
